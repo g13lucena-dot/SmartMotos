@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "condicao": "usado",
+    "marca": "Honda",
+    "modelo": "CB 300R",
+    "ano": "2024",
+    "km": "5.000 km",
+    "cor": "Preta",
+    "motor": "300cc",
+    "preco": "22900",
+    "whats": "",
+    "fotos": [],
+    "desc": "Naked esportiva com motor monocilíndrico 300cc. Freios ABS, painel digital. Excelente estado."
+  },
+  {
+    "id": 2,
+    "condicao": "usado",
+    "marca": "Yamaha",
+    "modelo": "MT-07",
+    "ano": "2023",
+    "km": "12.000 km",
+    "cor": "Cinza",
+    "motor": "689cc",
+    "preco": "54900",
+    "whats": "",
+    "fotos": [],
+    "desc": "Motor CP2 bicilíndrico 689cc. Design agressivo, instrumentação digital TFT."
+  },
+  {
+    "id": 3,
+    "condicao": "novo",
+    "marca": "Honda",
+    "modelo": "CG 160 Titan",
+    "ano": "2024",
+    "km": "0 km",
+    "cor": "Vermelha",
+    "motor": "160cc",
+    "preco": "13900",
+    "whats": "",
+    "fotos": [],
+    "desc": "A moto mais vendida do Brasil. Econômica, confiável e versátil para o dia a dia."
+  }
+]

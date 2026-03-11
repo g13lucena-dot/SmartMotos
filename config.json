@@ -1,0 +1,20 @@
+{
+  "whats": "5567999999999",
+  "users": [
+    {
+      "id": 1,
+      "name": "AdminSmart",
+      "hash": "c22db90428a23e1e7fd30f8228ebea4804a12487a7a8ab3e4b4dd5ef8356c50a"
+    },
+    {
+      "id": 2,
+      "name": "AdminSmart2",
+      "hash": "f49a3fdb3ea41a95bf4f33a51e22b2e316db5d828e43c200b3222bb13b11e6eb"
+    },
+    {
+      "id": 3,
+      "name": "AdminSmart3",
+      "hash": "5d15815636435bf72444f0c858132c68ed4bcfe26fccbfa364c5318e1d2fd393"
+    }
+  ]
+}
